@@ -442,7 +442,7 @@ If you intend to reuse, modify, or redistribute substantial portions of the cour
 
 ## 👨‍💻 Author
 
-**Muhammad Saad**
+**Muhammad Saad Ahmed**
 
 This course was created as a free educational resource with the goal of making Python programming more accessible to students and beginners.
 
