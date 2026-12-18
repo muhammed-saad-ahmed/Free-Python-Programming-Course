@@ -32,7 +32,7 @@ The learning material emphasizes:
 
 ## 👨‍💻 About the Creator & Educational Purpose
 
-This **free Python course** was designed and developed by **Muhammad Saad** as an educational initiative to make programming knowledge more accessible to students and beginners.
+This **free Python course** was designed and developed by **Muhammad Saad Ahmed** as an educational initiative to make programming knowledge more accessible to students and beginners.
 
 I originally considered making this course a **paid learning resource**. However, I wanted the course to reach students who may not be able to afford paid programming courses or educational resources.
 
